@@ -217,4 +217,5 @@ blue = (int) (8.5 * pow ((1 - t), 3) * t * 255);
 ```
 # Sources
 [The Mandelbrot Set](http://warp.povusers.org/Mandelbrot/)
+
 [The Mandelbrot Set C++](https://solarianprogrammer.com/2013/02/28/mandelbrot-set-cpp-11/)
