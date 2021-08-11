@@ -24,7 +24,7 @@ As a result, you get the following picture:
 
 The accuracy of the fractal depends on the number of iterations performed. The more there are, the more accurate the fractal.
 
-#Algebraic fractals
+# Algebraic fractals
 From the point of view of mathematics, the most interesting are algebraic fractals. The most famous of these are the Mandelbrot set and the Julia set.
 
 These fractals are set on the complex plane.
