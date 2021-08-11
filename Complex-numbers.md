@@ -30,4 +30,5 @@ But what is a complex plane and where to get it?
 To get a complex plane, you just need to do a small "rebranding" of the plane we are used to: replace the _x_ axis with the _re_ (real part) axis, and the _y_ - with _im_ (imaginary part).
 
 On the resulting plane, you can now mark any complex number, because it also consists of two components (_re, im_), like the coordinates (_x, y_) that are already familiar to us:
+
 ![](https://raw.githubusercontent.com/VBrazhnik/Fract-ol/master/images/complex_plane.svg)
