@@ -1,6 +1,6 @@
 Welcome to the fract-ol wiki!
 
-1. Get started
+1. [Introduction](https://github.com/symatevo/fract-ol/wiki/Introduction)
 2. Classification of fractals
 3. Complex numbers
 4. Mandelbrot set
